@@ -4,10 +4,16 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |------------|----|-------------|---------------------:|
 |Acumen|CHA|An economics skill to be used for adjusting buy/sell prices and in possible future econ modules.|*N/A*|
 |Agility|DEX|Derives the Dodge Modifier. Also used as a general check.|*N/A*|
+|Agriculture|05|*(Harvesting)* Identify plants and refine their produce into useful elements for crafting|Reap|
 |Archery|DEX*3|*(Combat Ability)* Controls use/accuracy of bows & crossbows.|*N/A*|
+|Armouring|00|*(Crafting) Turn metals, leather, and other material into wearable armour or shields.|*N/A*|
+|Chemistry|00|*(Crafting)*Turns materials into reagents, propellants, and explosives|Crafting Gate|
 |Concealment|WIS|Controls the efficacy of sneak, a possible combat avoidance move, and hide, which is used to hide objects from searches.|Sneak, Hide|
 |Cryptography|INT*(1/3)|Can bypass/presolve some puzzles and is used in player generation of the same.|Analyse, Decrypt, Encrypt|
 |Disguise|CHA|With supplies, allows a chance to bypass some aggro causes/occasionally gain faction rewards|Disguise|
 |Listen|WIS*3|Passive counter-sneak and remote sensing - may reveal movement or conversation in adjacent rooms|*N/A*|
+|Leatherworking|05|*(Harvesting)*Harvest animal and monster skins and other organs to use in other crafts|Skin|
 |Locksmithing|00|Bypass locks and create both locks and keys with materials|Pick, Impression, Enlock|
+|Metalurgy|05|*(Harvesting)*Identify and refine metals and gems for higher-level crafting|Prospect|
+|Machining|00|*(Crafting)*Make materials for gunsmiths/locksmiths and standalone devices|*N/A*|
 |Pharmacology|00|*Crafting Ability* Create healing items and toxins from raw materials.|Crafting Gate|
