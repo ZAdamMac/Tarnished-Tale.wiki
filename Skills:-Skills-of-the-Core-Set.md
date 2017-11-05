@@ -14,6 +14,9 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Listen|WIS*3|Passive counter-sneak and remote sensing - may reveal movement or conversation in adjacent rooms|*N/A*|
 |Leatherworking|05|*(Harvesting)* Harvest animal and monster skins and other organs to use in other crafts|Skin|
 |Locksmithing|00|Bypass locks and create both locks and keys with materials|Pick, Impression, Enlock|
-|Metalurgy|05|*(Harvesting)* Identify and refine metals and gems for higher-level crafting|Prospect|
 |Machining|00|*(Crafting)* Make materials for gunsmiths/locksmiths and standalone devices|*N/A*|
+|Marksmanship|DEX*3|Controls the use of firearm-type weapons|*N/A*|
+|Martial Arts|STR*3|Skill to use unarmed attacks, claws, and other exotic weapons|*N/A*|
+|Metalurgy|05|*(Harvesting)* Identify and refine metals and gems for higher-level crafting|Prospect|
 |Pharmacology|00|*(Crafting)* Create healing items and toxins from raw materials.|Crafting Gate|
+|Swordsmanship|STR*3|Skill to use one-handed and two-handed swords and knives (incl. throwing)|*N/A*|
