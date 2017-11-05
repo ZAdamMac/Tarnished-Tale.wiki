@@ -25,7 +25,7 @@ Options following `hasAbility` follow the format `abilityname:string` as above.
 # Handling Abilities
 Abilities need to be provided for in the game itself, more than just being general pass-fail checks. In core (`server-dev.py` and, later `server.py`), these abilities are handled by `taskAbility`, an async function. In order to do this they need to be added to the [Known Commands] section of `tarnished-core.dat` and coded for in taskAbility. Likewise in modules they must be included for under the appropriate handler function and included in the module's .dat file.
 
-#Special Case Skills
+# Special Case Skills
 ## Combat Skills
 A few skills are specifically combat skills - they are actually rolls to hit. They aren't in taskAbility or necessarily called for by skill checks but do need to be called by the combat function - get the appropriate skill from the equipped weapon and apply all necessary modifiers. The current general formula for a combat-to-hit is:
 ```
