@@ -25,4 +25,3 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Metalurgy|05|*(Harvesting)* Identify and refine metals and gems for higher-level crafting|Prospect|
 |Pharmacology|00|*(Crafting)* Create healing items and toxins from raw materials.|Crafting Gate|
 |Swordsmanship|STR*3|Skill to use one-handed and two-handed swords and knives (incl. throwing)|*N/A*|
-|Weaponsmithing|00|*Crafting* Take raw and refined materials and produce melee weapons of many kinds.|*N/A*|
