@@ -11,9 +11,11 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Axemanship|STR*3|Skill at arms with axes.|*N/A*|
 |Clobbering|STR*3|Skill at arms with clubs, maces, warhammers, and the like.|*N/A*|
 |Chemistry|00|*(Crafting)* Turns materials into reagents, propellants, and explosives|Crafting Gate|
+|Carpentry|00|*(Crafting)* You take working materials and produce furnishings from them|Crafting Gate|
 |Concealment|WIS|Controls the efficacy of sneak, a possible combat avoidance move, and hide, which is used to hide objects from searches.|Sneak, Hide|
 |Cryptography|INT*(1/3)|Can bypass/presolve some puzzles and is used in player generation of the same.|Analyse, Decrypt, Encrypt|
 |Disguise|CHA|With supplies, allows a chance to bypass some aggro causes/occasionally gain faction rewards|Disguise|
+|Forestry|05|*(Harvesting)* Harvest lumber and other raw materials and ready them for construction|Log|
 |Leatherworking|05|*(Harvesting)* Harvest animal and monster skins and other organs to use in other crafts|Skin|
 |Locksmithing|00|Bypass locks and create both locks and keys with materials|Pick, Impression, Enlock|
 |Machining|00|*(Crafting)* Make materials for gunsmiths/locksmiths and standalone devices|*N/A*|
