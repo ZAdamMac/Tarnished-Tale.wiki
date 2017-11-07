@@ -16,6 +16,7 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Cryptography|INT*(1/3)|Can bypass/presolve some puzzles and is used in player generation of the same.|Analyse, Decrypt, Encrypt|
 |Disguise|CHA|With supplies, allows a chance to bypass some aggro causes/occasionally gain faction rewards|Disguise|
 |Forestry|05|*(Harvesting)* Harvest lumber and other raw materials and ready them for construction|Log|
+|Gunsmithing|00|*(Crafting)* Manufacturing firearms and ammunition from their precursors|Crafting Gate|
 |Leatherworking|05|*(Harvesting)* Harvest animal and monster skins and other organs to use in other crafts|Skin|
 |Locksmithing|00|Bypass locks and create both locks and keys with materials|Pick, Impression, Enlock|
 |Machining|00|*(Crafting)* Make materials for gunsmiths/locksmiths and standalone devices|*N/A*|
@@ -24,3 +25,4 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Metalurgy|05|*(Harvesting)* Identify and refine metals and gems for higher-level crafting|Prospect|
 |Pharmacology|00|*(Crafting)* Create healing items and toxins from raw materials.|Crafting Gate|
 |Swordsmanship|STR*3|Skill to use one-handed and two-handed swords and knives (incl. throwing)|*N/A*|
+|Weaponsmithing|00|*Crafting* Take raw and refined materials and produce melee weapons of many kinds.|*N/A*|
