@@ -7,6 +7,8 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Agriculture|05|*(Harvesting)* Identify plants and refine their produce into useful elements for crafting|Reap|
 |Archery|DEX*3|*(Combat Ability)* Controls use/accuracy of bows & crossbows.|*N/A*|
 |Armouring|00|*(Crafting) Turn metals, leather, and other material into wearable armour or shields.|*N/A*|
+|Axemanship|STR*3|Skill at arms with axes.|*N/A*|
+|Clobbering|STR*3|Skill at arms with clubs, maces, warhammers, and the like.|*N/A*|
 |Chemistry|00|*(Crafting)* Turns materials into reagents, propellants, and explosives|Crafting Gate|
 |Concealment|WIS|Controls the efficacy of sneak, a possible combat avoidance move, and hide, which is used to hide objects from searches.|Sneak, Hide|
 |Cryptography|INT*(1/3)|Can bypass/presolve some puzzles and is used in player generation of the same.|Analyse, Decrypt, Encrypt|
