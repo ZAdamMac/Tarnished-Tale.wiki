@@ -18,6 +18,5 @@ The present DB structure is below, in the form of a list of their names and colu
 |ATRIBSCORES|n/a| fk(ATRIBASE.atribID), fk(CHARACTERS.charSID), expy| The current attributes applied to each and every character and their expiry (if permanent, 0)
 |ITEMBASE|itemID|itemName, lookDesc, helpText, startingUses, equipsTo, isWeapon, weaponType, defense, attack, effect| A database of all items in game.
 |ITEMSCORE|n/a| fk(CHARACTERS.charSID), fk(ITEMBASE.itemID), quantity, equippedSlot, remainingUses, modDef, modAtk, modEffect| Instantiated inventory of all characters, including fields to allow for modified item scores in the case of equipment enhancements applied.|
-|$WORLD|roomSID|name, desc, listContents, listStaticNPCs, listExits, listScripts| A world table is created for each world directory in the game data folder. The design of this table is potentially subject to change as future functions are introduced.| 
 
 *Note: the switch system may go unusued as other methods of story progression tracking exist, but it is a good way to track quest completion and the like so it may remain used regardless*
