@@ -22,6 +22,6 @@ To that end, we're laying out the following requirements.
     - Skills
     - Items
     - NPCs
--GlobalRefresh and LocalRefresh Encoded
--Botting for Static NPCs
--Admin Panel Improvements to include online DB modification.
+- GlobalRefresh and LocalRefresh Encoded
+- Botting for Static NPCs
+- Admin Panel Improvements to include online DB modification.
