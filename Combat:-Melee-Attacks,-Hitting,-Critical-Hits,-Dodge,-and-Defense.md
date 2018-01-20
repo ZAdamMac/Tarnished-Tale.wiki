@@ -28,10 +28,10 @@ def rollCrit():
 If hit by a non-critical attack, the defending character has a chance to mitigate the damage using a dodge - the dodge chance is a special chance derived from their overall agility score, which is bounded between 0% and 25% and determined logarithmically. As before, a random floating point number between 0 and 1 is generated, and if it is less than the dodge chance the dodge was successful and damage is fully mitigated.
 
 # Defender's Roll for Defence
-A defender then rolls for another random floating point number between 0 and 1. This amount compared against their overall Damage Factor score expressed as a percentage. If the roll was less, the attack is blocked, the damage is fully mitigated, and, if implemented, any armour with a durability score takes durability damage.
+A defender then rolls for another random floating point number between 0 and 1. This amount compared against some logarithmic expression of their Defence Factor. If the roll was less, the attack is blocked, the damage is reduced by factDef, and, if implemented, any armour with a durability score takes durability damage.
 
 ## Overall Note on Mititgation Chance
-If a player with the maximum weapon skill of 99 attacks a player with the maximum dodge and defence values of 25% and 50%, the total chance of the attack being blocked is on the order of 13%, unless the attacking player has an elevated luck score. As a note, the chanceDef value is not hard capped at 50% - some games may include armour items that raise the value beyond that point.
+If a player with the maximum weapon skill of 99 attacks a player with the maximum dodge and defence values of 25% and 50%, the total chance of the attack being blocked is on the order of 37%, unless the attacking player has an elevated luck score. As a note, the chanceDef value is not hard capped at 50% - some games may include armour items that raise the value beyond that point.
 
 # Rolling for Damage
 Rolling for damage is somewhat easier - a logarithmic formula is used to derive damage bonus from strength and any existing attributes, including bonuses or attributes attached the weapon. This damage bonus is then applied to a damage number generated in the range between the upper and lower bounds of that weapon's damage range, and applied to the target.
