@@ -5,9 +5,9 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Acumen|CHA|An economics skill to be used for adjusting buy/sell prices and in possible future econ modules.|*N/A*|
 |Alertness|WIS*3|Passive counter-sneak and remote sensing - may reveal movement or conversation in adjacent rooms|*N/A*|
 |Agility|DEX|Derives the Dodge Modifier. Also used as a general check.|*N/A*|
-|Agriculture|05|*(Harvesting)* Identify plants and refine their produce into useful elements for crafting|Reap|
+|Agriculture|05|*(Harvesting)* Identify plants and refine their produce into useful elements for crafting|Reap, Crafting Gate|
 |Archery|DEX*3|*(Combat Ability)* Controls use/accuracy of bows & crossbows.|*N/A*|
-|Armouring|00|*(Crafting) Turn metals, leather, and other material into wearable armour or shields.|*N/A*|
+|Armouring|00|*(Crafting) Turn metals, leather, and other material into wearable armour or shields.|*Crafting Gate*|
 |Axemanship|STR*3|Skill at arms with axes.|*N/A*|
 |Clobbering|STR*3|Skill at arms with clubs, maces, warhammers, and the like.|*N/A*|
 |Chemistry|00|*(Crafting)* Turns materials into reagents, propellants, and explosives|Crafting Gate|
@@ -17,6 +17,7 @@ The following skillset constitute the "core" skills of the Tarnished Tale gamesy
 |Disguise|CHA|With supplies, allows a chance to bypass some aggro causes/occasionally gain faction rewards|Disguise|
 |Forestry|05|*(Harvesting)* Harvest lumber and other raw materials and ready them for construction|Log|
 |Gunsmithing|00|*(Crafting)* Manufacturing firearms and ammunition from their precursors|Crafting Gate|
+|Husbandry|WIS| General ability at training and caring for animals | Tame, Train |
 |Leatherworking|05|*(Harvesting)* Harvest animal and monster skins and other organs to use in other crafts|Skin|
 |Locksmithing|00|Bypass locks and create both locks and keys with materials|Pick, Impression, Enlock|
 |Machining|00|*(Crafting)* Make materials for gunsmiths/locksmiths and standalone devices|*N/A*|
