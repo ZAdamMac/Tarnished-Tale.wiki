@@ -1,7 +1,9 @@
 *"You find yourselves in a moderately well-lit tavern. A large and spacious corner booth is available, but as you take it the barman warns you that the kitchens are "down to it" and you won't do much better than snacks tonight."*
 
 *"I send the dwarf and the halfling to the bar to figure out snacks and beverages while I tell the elf to help me whittle some dice..."*
+
 *"Hey! No Recursing!"*
+
 *-Some antique RPG humour*
 
 **Character Generation** is the necessary evil of all RPGs, the first and often longest part of the game, short, of course, of the worldbuilding necessary on the part of the DM! In this respect, a game running on the Tarnished Tale engine is no different - save perhaps that the process is intended to be as simple as practical.
