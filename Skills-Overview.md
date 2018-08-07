@@ -4,10 +4,10 @@ All skills are scores from 0-99.
 
 A page to discuss specific skills from Core and their intended implementation method and schedules is being developed.
 
-#Example of a skill check
+# Example of a skill check
 J Random Human is attempting to cross a narrow beam. The narrow beam interactive object has a difficulty factor of 0.5 and is tied to the Agility skill. When J Random Human's player inputs the command `cross narrow beam`, the specific coding for the narrow beam calls `skillCheck("J Random Human", "Agility", 0.5)`
 
-The function will then fetch the skills string from J Random Human's entry in the CHARACTERS table, deserialize it, get the value of agility, multiply by the difficulty factor to get %success, and fetch a random number between 1-100. If rand < % success, skill check returns a success and whatever consequence of the success is coded for follows.
+The function will then fetch the skills the "Agility" value in the character's skills dictionary, multiply by the difficulty factor to get %success, and fetch a random number between 1-100. If rand < % success, skill check returns a success and whatever consequence of the success is coded for follows.
 
 # How Skills are Being Implemented Generally
 Individual skills have ideosyncratic checks beyond pass/fail called abilities that need to be coded for individually, but in general, all skills have some commonalities.
@@ -22,14 +22,17 @@ All skills for a given module exist in a file `$module_skills.dat` stored in `$t
 
 Options following `hasAbility` follow the format `abilityname:string` as above.
 
+Skills from the .dat file are imported into the module itself when the server imports the module.
+
 # Handling Abilities
-Abilities need to be provided for in the game itself, more than just being general pass-fail checks. In core (`server-dev.py` and, later `server.py`), these abilities are handled by `taskAbility`, an async function. In order to do this they need to be added to the [Known Commands] section of `tarnished-core.dat` and coded for in taskAbility. Likewise in modules they must be included for under the appropriate handler function and included in the module's .dat file.
+Abilities need to be provided for in the game itself, more than just being general pass-fail checks. In core (`TT-CORE.py`), these abilities appear as commands to import into Evennia.
 
 # Special Case Skills
 ## Combat Skills
 A few skills are specifically combat skills - they are actually rolls to hit. They aren't in taskAbility or necessarily called for by skill checks but do need to be called by the combat function - get the appropriate skill from the equipped weapon and apply all necessary modifiers. The current general formula for a combat-to-hit is:
+
 ```
-relevantability - target dodge factor - target damage factor < rand100 to hit
+relevantability - target dodge factor - target damage factor > rand100 to hit
 ```
 Bear in mind the combat system is still under development and this is subject to change. Crit% should somehow be made to scale with weapon% and luck.
 
